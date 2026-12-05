@@ -1,4 +1,4 @@
-# 🧰 Pierrick Toolbox
+# 🧰 Android Toolbox
 
 Application Android (Kotlin + Jetpack Compose, Material 3) regroupant **117 outils** classés en 12 catégories (dont un 🛡️ bloqueur de sites par VPN local avec mode focus, planning et code PIN) du quotidien, avec recherche et favoris (appui long pour épingler ⭐) :
 
